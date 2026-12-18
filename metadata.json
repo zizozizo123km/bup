@@ -1,0 +1,6 @@
+{
+  "name": "Stage Spotlight — 3D Singer Performance",
+  "description": "An interactive 3D concert stage scene featuring an articulated singer performing live with a handheld microphone, dynamic choreography, and stage lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
